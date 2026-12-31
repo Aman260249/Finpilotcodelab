@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-bg: #09090b;      /* Deep Obsidian Black */
+  --color-card-bg: #121215;      /* Matte Charcoal Surface */
+  --color-card-border: #27272a;  /* Crisp Zinc Border */
+  --color-brand-blue: #22c55e;   /* Primary Brand: Sharp Emerald */
+  --color-accent-green: #10b981; /* Income / Profit */
+  --color-accent-red: #f43f5e;   /* Expense / Loss (Modern Rose) */
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: #09090b;
+  color: #fafafa;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+}
